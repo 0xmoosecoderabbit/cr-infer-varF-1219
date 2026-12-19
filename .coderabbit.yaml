@@ -1,0 +1,6 @@
+reviews:
+  profile: assertive
+  review_details: true
+  tools:
+    fbinfer:
+      enabled: true
