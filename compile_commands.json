@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/proc/self/cwd",
+    "command": "sh probe.sh",
+    "file": "probe.c"
+  }
+]
